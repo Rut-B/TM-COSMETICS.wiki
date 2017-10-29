@@ -57,3 +57,5 @@ we will share our code via github.
 We will follow [google's](https://google.github.io/styleguide/javascriptguide.xml) coding conventions.
 ### key components of the product:
 (diagram...)
+this sequence diagram about item order from the application user:
+![project logo (this one for is taken from basecamp - a project management service)](https://www.klipfolio.com/sites/default/files/integrations/basecamp.png)
