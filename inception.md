@@ -17,16 +17,16 @@ Approval of customers and their joining to the service,Entering general informat
 Send a message to many customers, View messages and answer questions, Possibility of  managing the stock of products used by the institute, Option to sell products (possibly as an extension below). 
 
 ### Initial planning and evaluation:
-*Meet with the customers and prepare documents of the software requirement specifications- this part will include <br/>
+* Meet with the customers and prepare documents of the software requirement specifications- this part will include <br/>
  the general design of the system.<br/>
  We will give this step sround 1 iteration (3 weeks).<br/>
-*Prepare the UI (GUI) in order to show the customers. <br/>
+* Prepare the UI (GUI) in order to show the customers. <br/>
  We will give this step around 2 weeks.<br/>
-*From now on the team will divide into 2 sub-teams:<br/>
+* From now on the team will divide into 2 sub-teams:<br/>
   #The first will develop the app for the customers.<br/>
   #The second will develop the app for the cosmetician.<br/>
  We will give this step around 5 weeks (1.5 iterations).<br/>
-*Integration between the 2 apps so they share data and work together.<br/>
+* Integration between the 2 apps so they share data and work together.<br/>
  We will give this step around 2 weeks.<br/>
 * validation- all the team will participate in intensive validation process.<br/>
  We will give this step around 1 week.<br/>
