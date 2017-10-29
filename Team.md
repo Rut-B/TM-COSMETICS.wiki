@@ -12,7 +12,8 @@ Two of the team members work at intel in different teams -therefore they have ex
 Tehila M.- owner of a Cosmetic Institute in Jerusalem and Beitar Ilit,
 as for today,she manages her Cosmetic Institute using telephone, whats-app,etc.
 she accompanies this project,and we will meet her and plan the requirements of the application.
-there is another potential customer that has Cosmetic Institute in Jerusalem,(we are working on it)
+there is another potential customer that has Cosmetic Institute in Jerusalem,(we are working on it).</br>
+other than that- there is another customers... the patients who take the most convenient treatment  
 ### Team values:
 * Responsibility - Every member of the group needs to feel responsible for the success of the project.<br/>
 * Any task would be finished until the deadline, as part of scheduling.<br/>
