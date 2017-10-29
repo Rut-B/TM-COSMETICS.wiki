@@ -13,5 +13,8 @@ Tehila M.- she has Cosmetic Institute in Jerusalem and Beitar Ilit,
 she today, manage her Cosmetic Institute by telephone, what-app,etc.
 she accompany this project. and with her we will meet and plan the required of the application.
 there is another potential customer that has Cosmetic Institute in Jerusalem,(we working on it)
-### Team values:(sarael)
-### Communication ways:(sarael)
+### Team values:
+Responsibility - Every member of the group needs to feel responsible for the success of the project. Any task would be finished until the deadline, as part of scheduling.
+Listening and Support- Every member of the group needs to listen to each other, to be tolerant and to keep on open minded. Every member of the group will support and help the other members to reach the project's goal.
+### Communication ways:
+We will be contacted by the chat group at github and at planned meetings
