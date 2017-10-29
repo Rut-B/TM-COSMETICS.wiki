@@ -1,4 +1,7 @@
 ### Development methods:
+we will develop the application in the agile method- like that we can follow up in a better way after <br />
+the critical things - that they are really done on time as needed!
+to read more about the scrum (agile) method go to: (https://en.wikipedia.org/wiki/Agile_software_development)
 ### application content:
 The appellation will have basic options with extension to additional functions for the cosmetician.<br/>
 **Customer Functions:**<br/>
