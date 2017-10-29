@@ -15,8 +15,8 @@ she accompany this project. and with her we will meet and plan the required of t
 there is another potential customer that has Cosmetic Institute in Jerusalem,(we working on it)
 ### Team values:
 *Responsibility - Every member of the group needs to feel responsible for the success of the project.<br/>
-* Any task would be finished until the deadline, as part of scheduling.<br/>
+*Any task would be finished until the deadline, as part of scheduling.<br/>
 *Listening and Support- Every member of the group needs to listen to each other, to be tolerant and to keep on open minded.<br/>
-* Every member of the group will support and help the other members to reach the project's goal.
+*Every member of the group will support and help the other members to reach the project's goal.
 ### Communication ways:
 We will be contacted by the chat group at github and at planned meetings
