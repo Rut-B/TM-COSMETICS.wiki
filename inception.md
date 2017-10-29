@@ -45,7 +45,6 @@ we will distribute our pruduct using heroku.
 ### code sharing:
 we will share our code via github.
 ### Coding Conventions:
-We will follow [google's][! google_conv] coding conventions.
-[google_conv]:https://google.github.io/styleguide/javascriptguide.xml
+We will follow [google's](https://google.github.io/styleguide/javascriptguide.xml) coding conventions.
 ### key components of the product:
 (diagram...)
