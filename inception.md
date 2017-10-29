@@ -20,10 +20,10 @@ we plan to deal with these risks by Creating meetings with the Institute, and de
 and by estimating the size of customers who do not have an internet network,and finding a suitable solution.
 
 ### How we will develop our product:
-### How to distribute our product:
+### product distributing:
 we will distribute our pruduct using heroku.
 ### code sharing:
-we will share oour code via github.
+we will share our code via github.
 ### Coding Conventions:
 ### key components of the product:
 (diagram...)
