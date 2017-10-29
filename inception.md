@@ -8,7 +8,8 @@ Setting an appointment and  a reminder for it,view info about the institute,leav
  order a particular product (may be expanded later).
 **Additional functions for the Institute's cosmetologist:**<br/>
 Approval of customers and their joining to the service,Entering general information, Update prices,add new treatment,
-Senda message to many customers, View messages and answer questions, Possibility of  managing the stock of products used by the institute,,Option to sell products (possibly as an extension below).<br/>
+Senda message to many customers, View messages and answer questions, Possibility of  managing the stock of products used by the institute,,Option to sell products (possibly as an extension below). 
+
 ### Initial planning and evaluation:
 ### risk management:
 * There may be confusion in understanding requirements because the client is not from the programming world.
