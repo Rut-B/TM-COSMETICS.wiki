@@ -31,10 +31,13 @@ Send a message to many customers, View messages and answer questions, Possibilit
 * validation- all the team will participate in intensive validation process.<br/>
  We will give this step around 1 week.<br/>
 
-### risk management:
+### Risk management:
 * There may be confusion in understanding requirements because the client is not from the programming world.
-* It is possible that the customer will not be interested in the future out of fear of exposure to the various issues (income tax, etc.)
+* It is possible that the customer will not be interested in the future out of fear of exposure to the various issues (the application store the data of the customer, this mean that there entering can will be calculate by the tax authorities)
 * It is possible that there will still be trouble in managing the times since some  customers do not have access to the Internet.
+* The duration will be short, so there is risk that project can't be finished
+* the team has many participates so there is risk that team will not be able to cooperate together,
+* this application  can be develop by someone else and he distribute it before we will finish, so we can losing the customers.
 
 we plan to deal with these risks by Creating meetings with the Institute, and developing in the AGILE method, so that the client will be able to view the development more clearly and to comment on the development on an ongoing basis.
 and by estimating the size of customers who do not have an internet network,and finding a suitable solution.
