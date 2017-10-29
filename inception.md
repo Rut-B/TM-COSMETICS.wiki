@@ -1,6 +1,6 @@
 ### Development methods:
 ### application content:
-The appellation will have basic options with extension to additional functions, which means that the cosmetician will have additional options besides the functions provided to the customer.
+The appellation will have basic options with extension to additional functions, which means that the cosmetician will have additional options besides the functions provided to the customer.</br>
 **Customer Functions:**
 The customer must first register to the system after receiving approval from the Institute for possible applications:
 • Determining the type of treatment - for the duration of the treatment. Viewing available times - view by day, week, month, and price.
