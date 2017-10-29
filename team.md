@@ -1,7 +1,7 @@
-# Our team:
- Ruti Biton
- Sara Elmaliach
-Yael Feldman
- Noami Jofen
-Tamar Klor
-Chemdi Garber
+# Our team:<br/>
+ Ruti Biton<br/>
+ Sara Elmaliach<br/>
+Yael Feldman<br/>
+ Noami Jofen<br/>
+Tamar Klor<br/>
+Chemdi Garber<br/>
