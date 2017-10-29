@@ -1,8 +1,8 @@
 ### Development methods:
-we will develop the application in the agile method- like that we can follow up in a better way after <br />
-the critical things - that they are really done on time as needed!
+we will develop the application in the agile method- so we will be able to follow up in a better way after <br />
+the critical thingsin the project -and make sure that they are really done on time as needed!
 The method is also good for our customers- people from outside the "world of software"- after every iteration <br/>
-customers could see the progress of the project and give feedbacks.<br/>
+customers could see the progress of the project and give feedback.<br/>
 to read more about the scrum (agile) method go to: https://en.wikipedia.org/wiki/Agile_software_development<br />
 In order to have the project ready on time we will meet - the whole team at least once in 3 weeks.<br/>
 ### application content:
@@ -35,9 +35,9 @@ Send a message to many customers, View messages and answer questions, Possibilit
 * There may be confusion in understanding requirements because the client is not from the programming world.
 * It is possible that the customer will not be interested in the future out of fear of exposure to the various issues (the application store the data of the customer, this mean that there entering can will be calculate by the tax authorities)
 * It is possible that there will still be trouble in managing the times since some  customers do not have access to the Internet.
-* The duration will be short, so there is risk that project can't be finished
-* the team has many participates so there is risk that team will not be able to cooperate together,
-* this application  can be develop by someone else and he distribute it before we will finish, so we can losing the customers.
+* The duration of development will be short, so there is a risk that project won't be finished.
+* the team has many participants so there is risk that team will not be able to cooperate well together.
+* this application  can be developed by someone else and be distributed before we will finish, so we can loose the customers.
 
 we plan to deal with these risks by Creating meetings with the Institute, and developing in the AGILE method, so that the client will be able to view the development more clearly and to comment on the development on an ongoing basis.
 and by estimating the size of customers who do not have an internet network,and finding a suitable solution.
@@ -47,7 +47,7 @@ and by estimating the size of customers who do not have an internet network,and 
 * The developing env. will be visual code.<br/>
 * For the system's DB we will use a google's technology called firebase.<br/>
 * The server side will be developed using nodejs.<br/>
-Of course that we take into consideration changes in these plans if when going deeper into design a different technology will seem better for us.<br/>
+Of course' we take into consideration changes in these plans if when going deeper into design a different technology will seem better for us.<br/>
 * We will probably (depends on amount of features that we will actually develop) contact email\ sms servers.<br/>
 ### product distributing:
 we will distribute our pruduct using heroku.
