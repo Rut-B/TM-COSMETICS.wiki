@@ -58,4 +58,6 @@ We will follow [google's](https://google.github.io/styleguide/javascriptguide.xm
 ### key components of the product:
 the main diagrams:
 1. sequence diagram about item order from the application user:
+[sequence diagram-for setting a turn scenario](https://github.com/TamarKl/exe1/blob/master/images/UMLturns.png)
+[sequence diagram-for sending message scenario](https://github.com/TamarKl/exe1/blob/master/images/UMLmassage.png)
 ![project logo (this one for is taken from basecamp - a project management service)](https://www.klipfolio.com/sites/default/files/integrations/basecamp.png)
