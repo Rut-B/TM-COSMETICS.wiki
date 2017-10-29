@@ -8,7 +8,7 @@
 ### differences in the team:
 Our team includes married and single students.
 Two of the team members work at intel in different teams -therefore they have experience.The rest of the team doesn't have job experience.
-### our client:
+### our clients:
 Tehila M.- she has Cosmetic Institute in Jerusalem and Beitar Ilit,
 she today, manage her Cosmetic Institute by telephone, what-app,etc.
 she accompany this project. and with her we will meet and plan the required of the application.
