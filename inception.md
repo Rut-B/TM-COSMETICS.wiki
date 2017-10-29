@@ -23,8 +23,8 @@ Send a message to many customers, View messages and answer questions, Possibilit
 * Prepare the UI (GUI) in order to show the customers. <br/>
  We will give this step around 2 weeks.<br/>
 * From now on the team will divide into 2 sub-teams:<br/>
-  #The first will develop the app for the customers.<br/>
-  #The second will develop the app for the cosmetician.<br/>
+  # The first will develop the app for the customers.<br/>
+  # The second will develop the app for the cosmetician.<br/>
  We will give this step around 5 weeks (1.5 iterations).<br/>
 * Integration between the 2 apps so they share data and work together.<br/>
  We will give this step around 2 weeks.<br/>
