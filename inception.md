@@ -18,18 +18,18 @@ Send a message to many customers, View messages and answer questions, Possibilit
 
 ### Initial planning and evaluation:
 *Meet with the customers and prepare documents of the software requirement specifications- this part will include <br/>
- the general design of the system.
- We will give this step sround 1 iteration (3 weeks).
-*Prepare the UI (GUI) in order to show the customers. 
- We will give this step around 2 weeks.
-*From now on the team will divide into 2 sub-teams:
-  #The first will develop the app for the customers.
-  #The second will develop the app for the cosmetician.
- We will give this step around 5 weeks (1.5 iterations).
-*Integration between the 2 apps so they share data and work together.
- We will give this step around 2 weeks.
-* validation- all the team will participate in intensive validation process.
- We will give this step around 1 week.
+ the general design of the system.<br/>
+ We will give this step sround 1 iteration (3 weeks).<br/>
+*Prepare the UI (GUI) in order to show the customers. <br/>
+ We will give this step around 2 weeks.<br/>
+*From now on the team will divide into 2 sub-teams:<br/>
+  #The first will develop the app for the customers.<br/>
+  #The second will develop the app for the cosmetician.<br/>
+ We will give this step around 5 weeks (1.5 iterations).<br/>
+*Integration between the 2 apps so they share data and work together.<br/>
+ We will give this step around 2 weeks.<br/>
+* validation- all the team will participate in intensive validation process.<br/>
+ We will give this step around 1 week.<br/>
 
 ### risk management:
 * There may be confusion in understanding requirements because the client is not from the programming world.
