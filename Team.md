@@ -1,5 +1,5 @@
 ###  Our team:<br/>
- * Ruti Biton<br/>
+ * Rut Biton<br/>
  * Sara Elmaliach<br/>
 * Yael Feldman<br/>
  * Noami Jofen<br/>
