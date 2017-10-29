@@ -40,6 +40,12 @@ we plan to deal with these risks by Creating meetings with the Institute, and de
 and by estimating the size of customers who do not have an internet network,and finding a suitable solution.
 
 ### How we will develop our product:
+As explained before our product is a web app, so we will develop it with angular in the client side<br/>
+The developing env. will be visual code.<br/>
+For the system's DB we will use a google's technology called firebase.<br/>
+The server side will be developed using nodejs.<br/>
+Of course that we take into consideration changes in these plans if when going deeper into design a different technology will seem better for us.<br/>
+We will probably (depends on amount of features that we will actually develop) contact email\ sms servers.<br/>
 ### product distributing:
 we will distribute our pruduct using heroku.
 ### code sharing:
