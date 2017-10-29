@@ -59,5 +59,5 @@ We will follow [google's](https://google.github.io/styleguide/javascriptguide.xm
 the main diagrams:
 1. sequence diagram about item order from the application user:<br/>
 ![sequence diagram-for setting a turn scenario](https://github.com/TamarKl/exe1/blob/master/images/UMLturns.png)<br/>
-[sequence diagram-for sending message scenario](https://github.com/TamarKl/exe1/blob/master/images/UMLmassage.png)<br/>
+![sequence diagram-for sending message scenario](https://github.com/TamarKl/exe1/blob/master/images/UMLmassage.png)<br/>
 ![project logo (this one for is taken from basecamp - a project management service)](https://www.klipfolio.com/sites/default/files/integrations/basecamp.png)
