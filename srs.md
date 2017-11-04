@@ -16,9 +16,9 @@ link
 
 #### Overview
 
-### Use cases
+### [Use cases](https://github.com/Rut-B/TM-COSMETICS/wiki/Use-cases) include:
 
-### Actor & Stakeholer Table include:
+#### Actor & Stakeholer Table 
 
 #### Main Use-case Diagram
 
