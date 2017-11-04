@@ -8,7 +8,7 @@ link
 
 ### Introduction
 
-### Goal
+### [Goal](https://github.com/Rut-B/TM-COSMETICS/wiki/srs-Goal)
 
 ### Scope
 
