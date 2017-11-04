@@ -23,7 +23,7 @@
 
 #### UC2
 
-## User Stories
+## [User Stories](https://github.com/Rut-B/TM-COSMETICS/wiki/User-stories)
 
 ## Other / Non-functioanl Requirements
 
