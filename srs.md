@@ -6,15 +6,15 @@
 Optional: SRS External Document:
 link
 
-### Introduction
+## [Introduction](https://github.com/Rut-B/TM-COSMETICS/wiki/srs-Goal) include:
 
-### [Goal](https://github.com/Rut-B/TM-COSMETICS/wiki/srs-Goal)
+#### Goal
 
-### Scope
+#### Scope
 
-### Glossary
+#### Glossary
 
-### Overview
+#### Overview
 
 ### Use cases
 
