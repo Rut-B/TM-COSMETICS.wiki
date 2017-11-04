@@ -1,10 +1,7 @@
-## SRS- software requirements specifications
-### Prototype & Risk Status
+# SRS- software requirements specifications
 
-### SRS-Review-Summary
 
-Optional: SRS External Document:
-link
+
 
 ## [Introduction](https://github.com/Rut-B/TM-COSMETICS/wiki/srs-Goal) include:
 
