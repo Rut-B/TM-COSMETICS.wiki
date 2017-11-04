@@ -3,7 +3,7 @@
 
 
 
-## [Introduction](https://github.com/Rut-B/TM-COSMETICS/wiki/srs-Goal) include:
+## [Introduction](https://github.com/Rut-B/TM-COSMETICS/wiki/Introduction) include:
 
 #### Goal
 
