@@ -18,13 +18,13 @@ link
 
 ### Use cases
 
-### Actor & Stakeholer Table
+### Actor & Stakeholer Table include:
 
-### Main Use-case Diagram
+#### Main Use-case Diagram
 
-### UC1
+#### UC1
 
-### UC2
+#### UC2
 
 ### User Stories
 
