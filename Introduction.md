@@ -65,7 +65,7 @@ A תוכל לבחור שישנן שתי קטגוריות של טיפול –טי
 
 
 
-(צילום –)
+[המחשת תהליך](https://github.com/Rut-B/TM-COSMETICS/wiki/Prototype)
 
 
 
