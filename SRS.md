@@ -33,6 +33,6 @@
 
 #### Additional Requirements
 
-## User Interface Prototype
+## [User Interface Prototype](https://github.com/Rut-B/TM-COSMETICS/wiki/Prototype)
 
 ## Requirements Table (optional)
