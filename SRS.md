@@ -35,4 +35,4 @@
 
 ## [User Interface Prototype](https://github.com/Rut-B/TM-COSMETICS/wiki/Prototype)
 
-## [For clarification](https://github.com/Rut-B/TM-COSMETICS/wiki/clar-List-.)
+## [For clarification](https://github.com/Rut-B/TM-COSMETICS/wiki/Clr.-List)
