@@ -16,7 +16,7 @@ link
 
 #### Overview
 
-### [Use cases](https://github.com/Rut-B/TM-COSMETICS/wiki/Use-cases) include:
+## [Use cases](https://github.com/Rut-B/TM-COSMETICS/wiki/Use-cases) include:
 
 #### Actor & Stakeholer Table 
 
@@ -26,16 +26,16 @@ link
 
 #### UC2
 
-### User Stories
+## User Stories
 
-### Other / Non-functioanl Requirements
+## Other / Non-functioanl Requirements
 
-### Environmental Requirements
+## Environmental Requirements include:
 
-### Hardware Requirements
+#### Hardware Requirements
 
-### Additional Requirements
+#### Additional Requirements
 
-### User Interface Prototype
+## User Interface Prototype
 
-### Requirements Table (optional)
+## Requirements Table (optional)
