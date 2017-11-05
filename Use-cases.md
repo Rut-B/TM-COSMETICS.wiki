@@ -1,5 +1,5 @@
 
-
+<div dir="rtl">
 
 tamar / chemdi / noami ?
 
