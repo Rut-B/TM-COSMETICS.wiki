@@ -25,9 +25,9 @@
 
 ## [User Stories](https://github.com/Rut-B/TM-COSMETICS/wiki/User-stories)
 
-## [Other / Non-functioanl Requirements](https://github.com/Rut-B/TM-COSMETICS/wiki/other)
+## [Other / Non-functioanl Requirements](https://github.com/Rut-B/TM-COSMETICS/wiki/Env-Requirements)
 
-## [Environmental Requirements](https://github.com/Rut-B/TM-COSMETICS/wiki/Env-Requirements) include:
+## [Environmental Requirements](https://github.com/Rut-B/TM-COSMETICS/wiki/other) include:
 
 #### Hardware Requirements
 
