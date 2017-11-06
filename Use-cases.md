@@ -70,7 +70,11 @@ every usecase in the diagrams below updates the DB.
 ![](https://github.com/TamarKl/exe1/blob/master/images/cosmeticianMore.png)
 
 <div dir="rtl">
-# טבלת סיכום
+
+#  טבלת סיכום
+
 <div/>
+
 ![table](https://github.com/Rut-B/TM-COSMETICS/blob/master/table.PNG)
+
 </div>
