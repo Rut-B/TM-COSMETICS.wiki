@@ -52,7 +52,11 @@
 |**תרחישים חלופיים**||
 </div>
 <div dir="ltr">
+### note:
 
+our system works with a firebase DB- the DB will contain the data of appointments and products.
+
+every usecase in the diagrams below updates the DB.
 ### use case diagram for the customer's side in appointment reservation:
 
 ![](https://github.com/TamarKl/exe1/blob/master/images/%D7%99%D7%95%D7%9E%D7%9F-%D7%A6%D7%93-%D7%9C%D7%A7%D7%95%D7%97.png)
