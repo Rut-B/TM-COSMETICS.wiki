@@ -71,6 +71,6 @@ every usecase in the diagrams below updates the DB.
 
 <div dir="rtl">
 # טבלת סיכום
-![table](https://github.com/Rut-B/TM-COSMETICS/blob/master/table.PNG)
 <div/>
+![table](https://github.com/Rut-B/TM-COSMETICS/blob/master/table.PNG)
 </div>
