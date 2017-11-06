@@ -50,7 +50,8 @@
 | **תרחיש הצלחה עיקרי**|1.המערכת מציגה לקוסמטיקאית מסך כניסה עם אופציה של ניהול יומן טיפולים<br/> 2. הקוסמטיקאית מזינה זמינות טיפולים ומבקשת לעדכן יומן<br/>  3. המערכת מאשרת את העדכון ומציגה שוב את מסך הכניסה | 
   |**הרחבות (שגיאות)** ||
 |**תרחישים חלופיים**||
-
+</div>
+<div dir="ltr">
 ### :use case diagram for the customer's side in appointment reservation
 
 ![](https://github.com/TamarKl/exe1/blob/master/images/%D7%99%D7%95%D7%9E%D7%9F-%D7%A6%D7%93-%D7%9C%D7%A7%D7%95%D7%97.png)
@@ -64,4 +65,4 @@
 ### :use case diagram for more operations from the cosmetician's side
 ![](https://github.com/TamarKl/exe1/blob/master/images/cosmeticianMore.png)
 
-
+</div>
