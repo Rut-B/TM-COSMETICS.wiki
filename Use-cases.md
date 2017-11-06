@@ -51,11 +51,10 @@
   |**הרחבות (שגיאות)** ||
 |**תרחישים חלופיים**||
 </div>
-<div dir="ltr">
-###  note:
+<div dir="ltr"><br/>
 
+### note:
 our system works with a firebase DB- the DB will contain the data of appointments and products.
-
 every usecase in the diagrams below updates the DB.
 ### use case diagram for the customer's side in appointment reservation:
 
