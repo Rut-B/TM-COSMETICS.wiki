@@ -27,7 +27,7 @@
 
 ## [Other / Non-functioanl Requirements](https://github.com/Rut-B/TM-COSMETICS/wiki/Env-Requirements)
 
-## [Environmental Requirements](https://github.com/Rut-B/TM-COSMETICS/wiki/other) include:
+## [Environmental Requirements](https://github.com/Rut-B/TM-COSMETICS/wiki/Env.-reqs) include:
 
 #### Hardware Requirements
 
