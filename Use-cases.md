@@ -69,4 +69,7 @@ every usecase in the diagrams below updates the DB.
 ### use case diagram for more operations from the cosmetician's side:
 ![](https://github.com/TamarKl/exe1/blob/master/images/cosmeticianMore.png)
 
+# טבלת סיכום
+
+![table](https://github.com/Rut-B/TM-COSMETICS)
 </div>
