@@ -52,7 +52,7 @@
 |**תרחישים חלופיים**||
 </div>
 <div dir="ltr">
-### note:
+###  note:
 
 our system works with a firebase DB- the DB will contain the data of appointments and products.
 
