@@ -55,7 +55,7 @@ we will distribute our pruduct using heroku.
 we will share our code via github.
 ### Coding Conventions:
 We will follow [google's](https://google.github.io/styleguide/javascriptguide.xml) coding conventions.
-### key components of the product:
+###[refs] key components of the product:
 there is main diagram of scenarios in the application developing.
 1. sequence diagram-for setting a turn scenario:<br/>this is main scenario: <br/><br/>
 
