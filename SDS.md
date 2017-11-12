@@ -4,8 +4,8 @@
 
 Main Product Features & Capabilities
 
-## [Diagram](https://github.com/Rut-B/TM-COSMETICS/wiki/Diagrams)
-### Deployment diagram
+## Diagram:
+### [Deployment diagram](https://github.com/Rut-B/TM-COSMETICS/wiki/deployment-diagram)
 ### CRC Cards & Class Diagrams
 ### Sequence Diagram
 
