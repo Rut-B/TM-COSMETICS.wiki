@@ -9,7 +9,7 @@ Main Product Features & Capabilities
 ### [CRC Cards & Class Diagrams](https://github.com/Rut-B/TM-COSMETICS/wiki/CRC)
 ### [Sequence Diagram](https://github.com/Rut-B/TM-COSMETICS/wiki/inception)
 
-## Persistence
+## [Persistence](https://github.com/Rut-B/TM-COSMETICS/wiki/presistence)
 ## Non-functional Requirements
 ## Security
 ## Product documentation
