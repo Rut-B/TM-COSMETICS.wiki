@@ -11,7 +11,7 @@ Main Product Features & Capabilities
 
 ## [Persistence](https://github.com/Rut-B/TM-COSMETICS/wiki/presistence)
 ## [Non-functional Requirements](https://github.com/Rut-B/TM-COSMETICS/wiki/Non-fun.)
-## Security
+## [Security](https://github.com/Rut-B/TM-COSMETICS/wiki/security)
 ## Product documentation
 ##  Initial Test Plan (optional)
 
