@@ -1,12 +1,12 @@
 # SDS - Software Design Specification
 
-##Introduction Document Goals
+## Introduction Document Goals
 
 Main Product Features & Capabilities
 
-##Diagram
+## Diagram
 ### Deployment diagram
-###CRC Cards & Class Diagrams
+### CRC Cards & Class Diagrams
 ### Sequence Diagram
 
 ## Persistence
