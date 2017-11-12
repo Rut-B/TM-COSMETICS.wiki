@@ -1,6 +1,6 @@
 # SDS - Software Design Specification
 
-## Introduction Document Goals
+## [Introduction Document Goals](https://github.com/Rut-B/TM-COSMETICS/wiki/Introduction-Document-Goals)
 
 Main Product Features & Capabilities
 
