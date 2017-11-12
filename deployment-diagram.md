@@ -1,5 +1,7 @@
 <div dir="rtl">
 
+[](!https://github.com/Rut-B/TM-COSMETICS/blob/master/DeploymentDiagram.png)
+
 **הסבר:**
 
 הרכיבים שתיארנו הם בעצם אפליקציית הדפדפן של המשתמש שפונה בעזרת HTTP לשרת האינטרנט שמציג לה את אפליקציית האינטרנט שלנו.
