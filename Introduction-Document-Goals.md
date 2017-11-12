@@ -9,7 +9,6 @@
 בין הדיאגרמות המתוארות:
 
 דיאגרמת ["Deployment diagram"](https://github.com/Rut-B/TM-COSMETICS/wiki/deployment-diagram)  הינו תרשים שמתאר את רכיבי החומרה עם רכיבי התוכנה שיושבים עליהם. התרשים מאפשר תכנון טוב 
-
 יותר של המערכת מתוך ראיה רחבה יותר של מרכיביה.
 
 אופן שמירת הנתונים  וניהול DB של המערכת מוצג בדיאגרמת ["Persistent diagram"](https://github.com/Rut-B/TM-COSMETICS/wiki/presistence)
