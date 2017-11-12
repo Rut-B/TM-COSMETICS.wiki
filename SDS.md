@@ -10,7 +10,7 @@ Main Product Features & Capabilities
 ### [Sequence Diagram](https://github.com/Rut-B/TM-COSMETICS/wiki/inception)
 
 ## [Persistence](https://github.com/Rut-B/TM-COSMETICS/wiki/presistence)
-## Non-functional Requirements
+## [Non-functional Requirements](https://github.com/Rut-B/TM-COSMETICS/wiki/Non-fun.)
 ## Security
 ## Product documentation
 ##  Initial Test Plan (optional)
