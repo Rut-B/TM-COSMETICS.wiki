@@ -25,7 +25,7 @@
 
 את אופן הביצוע הפונקצינליות  העקריות במערכת ניתן להבין מתוך
 
- [Sequence diagram](https://github.com/Rut-B/TM-COSMETICS/wiki/inception) דיאגרמה זו מיצגת את אופן ביצוע הפעולות מבחינת "רצף הזמן",בקישור ז  ישנן דיאגרמות עבור 
+ [Sequence diagram](https://github.com/Rut-B/TM-COSMETICS/wiki/inception) דיאגרמה זו מיצגת את אופן ביצוע הפעולות מבחינת "רצף הזמן",בקישור [זה] (https://github.com/Rut-B/TM-COSMETICS/wiki/inception) ישנן דיאגרמות עבור 
 
 הפונקצינליות העיקרית במערכת.
 
