@@ -1,6 +1,6 @@
 <div dir="rtl">
 
-[](!https://github.com/Rut-B/TM-COSMETICS/blob/master/DeploymentDiagram.png)
+![](https://github.com/Rut-B/TM-COSMETICS/blob/master/DeploymentDiagram.png)
 
 **הסבר:**
 
