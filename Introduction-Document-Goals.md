@@ -112,6 +112,18 @@
       
  * עדכון הלקוח TM בשרות חיצוני והסכמתו.
 
+# הפניות למשתמש:
+
+דיגרמות UML:
+
+ָ ["Deployment diagram"](https://github.com/Rut-B/TM-COSMETICS/wiki/deployment-diagram)
+["Persistent diagram"](https://github.com/Rut-B/TM-COSMETICS/wiki/presistence)
+["Sequence diagram"](https://github.com/Rut-B/TM-COSMETICS/wiki/seq-diagram) 
+ניהול סיכונים.
+טבלת סיכון](https://github.com/Rut-B/TM-COSMETICS/wiki/Risk-management )
+מדריך למשתמש[תיעוד](https://github.com/Rut-B/TM-COSMETICS/wiki/Product-documentation) 
+תוצאות סקר תיכון
+
 
  
 
