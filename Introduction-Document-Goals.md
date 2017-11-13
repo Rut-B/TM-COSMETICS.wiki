@@ -124,9 +124,11 @@
 ["Sequence diagram"](https://github.com/Rut-B/TM-COSMETICS/wiki/seq-diagram) 
 
 <div/>
-ניהול סיכונים.
-טבלת סיכון](https://github.com/Rut-B/TM-COSMETICS/wiki/Risk-management )
-מדריך למשתמש[תיעוד](https://github.com/Rut-B/TM-COSMETICS/wiki/Product-documentation) 
+
+[ניהול סיכונים.](https://github.com/Rut-B/TM-COSMETICS/wiki/Risk-management )
+
+[מדריך למשתמש](https://github.com/Rut-B/TM-COSMETICS/wiki/Product-documentation)
+ 
 תוצאות סקר תיכון
 
 
