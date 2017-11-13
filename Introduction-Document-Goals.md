@@ -115,10 +115,15 @@
 # הפניות למשתמש:
 
 דיגרמות UML:
+<div dir="ltr">
 
 ָ ["Deployment diagram"](https://github.com/Rut-B/TM-COSMETICS/wiki/deployment-diagram)
+
 ["Persistent diagram"](https://github.com/Rut-B/TM-COSMETICS/wiki/presistence)
+
 ["Sequence diagram"](https://github.com/Rut-B/TM-COSMETICS/wiki/seq-diagram) 
+
+<div/>
 ניהול סיכונים.
 טבלת סיכון](https://github.com/Rut-B/TM-COSMETICS/wiki/Risk-management )
 מדריך למשתמש[תיעוד](https://github.com/Rut-B/TM-COSMETICS/wiki/Product-documentation) 
