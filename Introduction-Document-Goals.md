@@ -130,7 +130,7 @@
 
 [מדריך למשתמש](https://github.com/Rut-B/TM-COSMETICS/wiki/Product-documentation)
  
-תוצאות סקר תיכון
+[תוצאות סקר תיכון](https://github.com/Rut-B/TM-COSMETICS/wiki/result-review)
 <div/>
 
  
