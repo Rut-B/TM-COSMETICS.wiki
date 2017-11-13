@@ -124,13 +124,14 @@
 ["Sequence diagram"](https://github.com/Rut-B/TM-COSMETICS/wiki/seq-diagram) 
 
 <div/>
+<div dir="rtl">
 
 [ניהול סיכונים.](https://github.com/Rut-B/TM-COSMETICS/wiki/Risk-management )
 
 [מדריך למשתמש](https://github.com/Rut-B/TM-COSMETICS/wiki/Product-documentation)
  
 תוצאות סקר תיכון
-
+<div/>
 
  
 
