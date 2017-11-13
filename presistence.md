@@ -1,1 +1,1 @@
-tamar& chemdi
+![](https://github.com/Rut-B/TM-COSMETICS/blob/master/persistanceDiagram.png)
