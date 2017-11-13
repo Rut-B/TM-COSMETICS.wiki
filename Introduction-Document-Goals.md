@@ -26,9 +26,7 @@
 
 את אופן הביצוע הפונקצינליות  העקריות במערכת ניתן להבין מתוך
 
- ["Sequence diagram"](https://github.com/Rut-B/TM-COSMETICS/wiki/seq-diagram) דיאגרמה זו מיצגת את אופן ביצוע הפעולות מבחינת "רצף הזמן",בקישור [זה](https://github.com/Rut-B/TM-COSMETICS/wiki/inception/_edit) ישנן דיאגרמות עבור 
-
-הפונקצינליות העיקרית במערכת.
+ ["Sequence diagram"](https://github.com/Rut-B/TM-COSMETICS/wiki/seq-diagram) דיאגרמה זו מיצגת את אופן ביצוע הפעולות מבחינת "רצף הזמן",בקישור [זה](https://github.com/Rut-B/TM-COSMETICS/wiki/seq-diagram) ישנן דיאגרמות עבור הפונקצינליות העיקרית במערכת.
 
 
  מסמך זה מכיל מידע עבור [דרישות לא פונקציונליות](https://github.com/Rut-B/TM-COSMETICS/wiki/Non-fun.), תוך הסבר על אופן מימושן מתוך תיכון המערכת
