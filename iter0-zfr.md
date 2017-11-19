@@ -1,7 +1,8 @@
 <div dir="rtl">
-##[מצב התקדמות אב טיפוס ניתן לראות כאן](https://github.com/Rut-B/TM-COSMETICS/projects/2)
 
-##רשימת מאפינים
+## [מצב התקדמות אב טיפוס ניתן לראות כאן](https://github.com/Rut-B/TM-COSMETICS/projects/2)
+
+## רשימת מאפינים
 ## תיעוד שלב ZFR
 ## תיכנון שלב הבא
 
