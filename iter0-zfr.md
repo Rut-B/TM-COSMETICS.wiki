@@ -1,6 +1,11 @@
 <div dir="rtl">
+##[מצב התקדמות אב טיפוס ניתן לראות כאן](https://github.com/Rut-B/TM-COSMETICS/projects/2)
 
-# דף זה מתאר את אופן מימוש  iter0-ZFR ואופן חלוקת העבודה בצוות.
+##רשימת מאפינים
+## תיעוד שלב ZFR
+## תיכנון שלב הבא
+
+## דף זה מתאר את אופן מימוש  iter0-ZFR ואופן חלוקת העבודה בצוות.
 
  עפי" הדרישות[ שלבי העבודה ](https://github.com/jce-il/se-class-materials/blob/master/docs/team/proj5-zfr.md).
 
