@@ -2,7 +2,7 @@
 
 # דף זה מתאר את אופן מימוש  iter0-ZFR ואופן חלוקת העבודה בצוות.
 
-עפי" הדרישות[שלבי העבודה ](https://github.com/jce-il/se-class-materials/blob/master/docs/team/proj5-zfr.md)
+ .עפי" הדרישות[ שלבי העבודה ](https://github.com/jce-il/se-class-materials/blob/master/docs/team/proj5-zfr.md)
 
 ### שלב 1. הגדרת איטרציות-סבבי הפיתוח כולל:(תמר)
 
