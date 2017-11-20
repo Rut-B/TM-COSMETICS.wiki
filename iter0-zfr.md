@@ -14,7 +14,7 @@
 
 בנית אב הטיפוס הינה בהסתמך על ארכיטקטורת אב הטיפוס הראשונית. [כאן](https://github.com/Rut-B/TM-COSMETICS/wiki/Prototype)
 קוד אב הטיפוס נמצא [כאן](https://github.com/Rut-B/TM-COSMETICS-CODE) המכיל דף בית עבור הלקוח ודפים נגזרים.
-לאחר הרצה ניתן לראות את המסכים הבאים:
+לאחר הרצת הקוד ניתן לראות את המסכים הבאים:
 ![](https://github.com/Rut-B/TM-COSMETICS/blob/master/home.PNG)
 
  [מצב התקדמות אב טיפוס ניתן לראות כאן](https://github.com/Rut-B/TM-COSMETICS/projects/1)
