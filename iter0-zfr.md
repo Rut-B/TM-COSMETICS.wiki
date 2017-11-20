@@ -16,7 +16,7 @@
 קוד אב הטיפוס נמצא [כאן](https://github.com/Rut-B/TM-COSMETICS-CODE) המכיל דף בית עבור הלקוח ודפים נגזרים.
 לאחר הרצת הקוד ניתן לראות את המסכים הבאים:
 ![](https://github.com/Rut-B/TM-COSMETICS/blob/master/home.PNG)
-
+![](https://github.com/Rut-B/TM-COSMETICS/blob/master/about.PNG)
  [מצב התקדמות אב טיפוס ניתן לראות כאן](https://github.com/Rut-B/TM-COSMETICS/projects/1)
 
 ## תיעוד המוצר:
