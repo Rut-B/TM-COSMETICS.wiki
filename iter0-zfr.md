@@ -9,10 +9,13 @@
 ## [בקרת גרסאות – Version Control](https://github.com/Rut-B/TM-COSMETICS-CODE)
 
  הכנסת כלי בקרת גרסאות לשימוש עבור הפרויקט המכיל כבר שלד של קבצי הפרויקט הכולל את אב הטיפוס.
+
 ## אב טיפוס
+
 בנית אב הטיפוס הינה בהסתמך על ארכיטקטורת אב הטיפוס הראשונית. [כאן](https://github.com/Rut-B/TM-COSMETICS/wiki/Prototype)
 קוד אב הטיפוס נמצא [כאן](https://github.com/Rut-B/TM-COSMETICS-CODE) המכיל דף בית עבור הלקוח ודפים נגזרים.
 לאחר הרצה ניתן לראות את המסכים הבאים:
+(https://github.com/Rut-B/TM-COSMETICS/blob/master/home.PNG)[]!
 
  [מצב התקדמות אב טיפוס ניתן לראות כאן](https://github.com/Rut-B/TM-COSMETICS/projects/1)
 ## תיעוד שלב ZFR
