@@ -4,7 +4,11 @@
 
 ## [רשימת מאפיינים (סיפורי משתמש) – Product Backlog](https://github.com/Rut-B/TM-COSMETICS/issues)
 
+
+
 ## [בקרת גרסאות – Version Control](https://github.com/Rut-B/TM-COSMETICS-CODE)
+
+ הכנסת כלי בקרת גרסאות לשימוש עבור הפרויקט המכיל כבר שלד של קבצי הפרויקט הכולל את אב הטיפוס.
 
 ### [מצב התקדמות אב טיפוס ניתן לראות כאן](https://github.com/Rut-B/TM-COSMETICS/projects/1)
 ## תיעוד שלב ZFR
