@@ -1,6 +1,6 @@
 <div dir="rtl">
 
-## [מצב התקדמות אב טיפוס ניתן לראות כאן](https://github.com/Rut-B/TM-COSMETICS/projects/2)
+## [מצב התקדמות אב טיפוס ניתן לראות כאן](https://github.com/Rut-B/TM-COSMETICS/projects/1)
 
 ## רשימת מאפינים
 
