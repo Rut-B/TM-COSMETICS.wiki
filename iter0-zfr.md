@@ -3,6 +3,9 @@
 
 
 ## [רשימת מאפיינים (סיפורי משתמש) – Product Backlog](https://github.com/Rut-B/TM-COSMETICS/issues)
+
+## [בקרת גרסאות – Version Control](https://github.com/Rut-B/TM-COSMETICS-CODE)
+
 ### [מצב התקדמות אב טיפוס ניתן לראות כאן](https://github.com/Rut-B/TM-COSMETICS/projects/1)
 ## תיעוד שלב ZFR
 עבור איטרציה זו הקדשנו זמן קצר יחסית (שבוע) ומטרת האיטרציה באופן כללי היא סיום התארגנות סופי לקראת תחילת הפיתוח.
