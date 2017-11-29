@@ -75,6 +75,6 @@ every usecase in the diagrams below updates the DB.
 
 <div/>
 
-![table](https://github.com/Rut-B/TM-COSMETICS/blob/master/table.PNG)
+![table](https://github.com/Rut-B/TM-COSMETICS/blob/master/images/table.PNG)
 
 </div>
