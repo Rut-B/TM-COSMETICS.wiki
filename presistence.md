@@ -13,4 +13,4 @@ The relations between the data structures shows data passing from object to obje
 
 <<...key>> means that it could be the key of the table - in a relational DB, or part of the key.
 
-![](https://github.com/Rut-B/TM-COSMETICS/blob/master/persistanceDiagram.png)
+![](https://github.com/Rut-B/TM-COSMETICS/blob/master/images/persistanceDiagram.png)
