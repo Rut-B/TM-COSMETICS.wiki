@@ -1,50 +1,57 @@
 # summery ITER1-MVP
 <div dir="rtl">
 
-תמונת מצב לוח משימות:
+## תמונת מצב לוח משימות:
 
 ![](https://github.com/Rut-B/TM-COSMETICS/blob/master/images/screen.png)
+## velocity
 
+תיכנון נכון של תוכן איטרציה.
+ 
+זמן מועט יחסית לפונקציות מסוימות.עיקוב הגיוני במשימות עקב התנסות ראשונית עם המוצר.
 
+### נקודות חוזק באיטרציה זו:
 
+עבודה בזוגות יעילה.
 
-#### Related Issues/Tasks
-- [ ] #1
-- [ ] #2
+###  נקודות תורפה באיטרציה זו:
 
-#### Scenario (test)
-- [ ] Step 1
-- [ ] ...
-- [ ] Expected result
+יש צורך בתיכנון נקודתי יותר.
 
-## User Story Template
-- As a ...
-- I want ...
-- So that ...
+הערכת זמן צריכה חישוב נוסף.
 
-## Bug Template
-#### Expected behavior
-#### Actual behavior
-#### Steps to reproduce the behavior
+### מצב נוכחי של המוצר:
 
-## Project Submission Template
-#### Iteration page: [here](../wiki/iter-6.md)
-#### Checklist, e.g.,:
-- [ ] Feature scenarios/tests passing
-- [ ] Iteration page updated, including:
-  - [ ] Iteration retrospective
-  - [ ] Code reviewes
-  - [ ] Client review
-  - [ ] Issues updates
-  - [ ] Section on application of course materials
-- [ ] git tag
-- [ ] Next iteration:
-  - [ ] Open page
-  - [ ] Select stories and plan issues
-  - [ ] Test scenarios
-- [ ] All engineers filled peer-review 
-- [ ] Submitted
-  - [ ] Announcement in chat room
-  - [ ] Assign this issue to checker
-  - [ ] Register for a review meeting
-<div/>
+המוצר מכיל מבנה בסיסי מחובר היטב.
+
+הכולל הכנה להצגה דינמית עפ"י המשתמשים.
+
+קוד יעיל ע"י שימוש בכלים חדשים של ANGULAR2 
+
+הקוד איכותי.
+
+עמידה בדרישות:(70%) יש לעדכן מצב מוצר אצל כל חברי הצוות.
+
+### עבודת הצוות:
+
+עבודה בזוגות הוכחה כיעילה.
+
+קצב התקדמות דורש שיפור(כולל הגדרת OWNERS ופרטי משימות עד פרטי זמן).
+
+[חוות דעת לקוח](https://github.com/Rut-B/TM-COSMETICS/wiki/THE-CUSTOMER)
+
+### ישום נושאים שנלמדו:
+
+* שימוש בניהול גרסאות בצורה משותפת.
+
+* התנסות בעבודה בSCRUM.
+
+* הערכות זמן ומאמץ.
+
+* שימוש בקוד פתוח.
+
+* שימוש בDB (תירגול).
+
+[משימות](https://github.com/Rut-B/TM-COSMETICS/projects/1)
+
+הפצה [כאן]()
