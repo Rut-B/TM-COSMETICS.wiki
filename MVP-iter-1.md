@@ -46,7 +46,7 @@
 
 [חוות דעת לקוח](https://github.com/Rut-B/TM-COSMETICS/wiki/THE-CUSTOMER)
 ### [סקר סיום סבב-מצגת](https://github.com/Rut-B/TM-COSMETICS/blob/master/images/%D7%A1%D7%A7%D7%A8%20%D7%A1%D7%99%D7%95%D7%9D%20%D7%A1%D7%91%D7%91.pptx)
-### ישום נושאים שנלמדו:
+### ישום נושאים שנלמדו(כולל חומרים מההצאה):
 
 * שימוש בניהול גרסאות בצורה משותפת.
 
