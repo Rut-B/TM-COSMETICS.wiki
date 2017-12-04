@@ -28,7 +28,7 @@
 
 סקרי קוד:
 
-
+https://github.com/angular/angularfire2/blob/master/docs/auth/getting-started.md
 
 #### עיצוב הדפים מבחינת מראה והגדרת אחריותן:
 
