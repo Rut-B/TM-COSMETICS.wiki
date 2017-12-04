@@ -88,6 +88,8 @@ https://github.com/angular/angularfire2/blob/master/docs/auth/getting-started.md
 
 תמיכה בכפתור לקביעת תור (פשוט)
 
+אחראי:רות
+
 #### דף מידע כללי:
 
 עיצוב 
