@@ -1,7 +1,7 @@
 # summery ITER1-MVP
 <div dir="rtl">
 
-[## תיכנון סבב הבא:](https://github.com/Rut-B/TM-COSMETICS/wiki/ITER2-MAIN-FUNC)
+## [ תיכנון סבב הבא:](https://github.com/Rut-B/TM-COSMETICS/wiki/ITER2-MAIN-FUNC)
 ## תמונת מצב לוח משימות:
 
 ![](https://github.com/Rut-B/TM-COSMETICS/blob/master/images/screen.png)
