@@ -1,5 +1,10 @@
-Todo: delete all unnecessary items, add suitable labels (with priotity and estimation), milestone, assignee, etc.
-## Feature Template
+# summery ITER1-MVP
+<div dir="rlt">
+תמונת מצב לוח משימות:
+[]!(https://github.com/Rut-B/TM-COSMETICS/blob/master/images/screen.png)
+
+
+
 
 #### Related Issues/Tasks
 - [ ] #1
@@ -40,3 +45,4 @@ Todo: delete all unnecessary items, add suitable labels (with priotity and estim
   - [ ] Announcement in chat room
   - [ ] Assign this issue to checker
   - [ ] Register for a review meeting
+<div/>
