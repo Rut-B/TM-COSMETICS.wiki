@@ -1,9 +1,9 @@
 # summery ITER1-MVP
-<div dir="rlt">
+<div dir="rtl">
 
 תמונת מצב לוח משימות:
 
-[]!(https://github.com/Rut-B/TM-COSMETICS/blob/master/images/screen.png)
+![](https://github.com/Rut-B/TM-COSMETICS/blob/master/images/screen.png)
 
 
 
