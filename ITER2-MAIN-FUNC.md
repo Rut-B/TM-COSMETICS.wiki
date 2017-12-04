@@ -102,7 +102,7 @@ https://github.com/angular/angularfire2/blob/master/docs/auth/getting-started.md
 
 ## בדיקות:
 
-1. כניסה למערכת באמצעות gmail account 
+ כניסה למערכת באמצעות gmail account 
 
 כשלון בכניסה עקב חוסר אימות
 
