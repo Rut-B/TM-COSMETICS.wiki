@@ -96,7 +96,7 @@ https://github.com/angular/angularfire2/blob/master/docs/auth/getting-started.md
 
 אפשור לקוסמטיקאית להוספת/שינוי מידע.
 
-אחראי:
+אחראי:sara-el ?
 
 משך זמן:יומיים
 
