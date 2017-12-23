@@ -63,7 +63,9 @@
 
 * שימוש בDB (תירגול).
 
-* שימוש ב ANGULAR MATERIALS.
+* שימוש ב ANGULAR MATERIALS (תירגול).
+
+* קוד יעיל בשפת ANGULAR (תירגול).
 
 [משימות](https://github.com/Rut-B/TM-COSMETICS/projects/1)
 
