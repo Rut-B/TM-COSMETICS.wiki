@@ -1,4 +1,4 @@
-# make all pages to work well.
+# Iter 3 basic Cosmetician's functionality. BCF
 <div dir="rtl">
 סבב זה מטרתו לממש פונקציונליות עיקריות עבור צד הקוסמטיקאית.
 
