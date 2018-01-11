@@ -1,4 +1,4 @@
-# summery ITER2-BFCS
+# summery ITER3-APAD-all pages are displayed.
 <div dir="rtl">
 
 ## [ תיכנון סבב הבא:](https://github.com/Rut-B/TM-COSMETICS/wiki/Iter-3--basic-Cosmetician's-functionality.)
