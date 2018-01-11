@@ -2,7 +2,7 @@
 <div dir="rtl">
 סבב זה מטרתו לממש פונקציונליות עיקריות עבור צד הקוסמטיקאית.
 
-### משימות הסבב מחולקות [כאן](https://github.com/Rut-B/TM-COSMETICS/milestone/3)
+### משימות הסבב מחולקות [כאן](https://github.com/Rut-B/TM-COSMETICS/milestone/4)
 
 ## בעלי תפקידים בסבב ופונקצינליות: 
 
