@@ -9,7 +9,7 @@
 ## סיכום סבב\רטרוספקטיבה:
 ### תמונת מצב לוח משימות:
 
-![](https://github.com/Rut-B/TM-COSMETICS/blob/master/images/github.PNG)
+![](https://github.com/Rut-B/TM-COSMETICS/blob/master/images/Untitled%20picture.png)
 ## velocity
 
 תיכנון נכון של תוכן איטרציה.
