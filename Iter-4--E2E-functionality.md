@@ -2,7 +2,7 @@
 <div dir="rtl">
 סבב זה מטרתו לממש פונקציונליות שלמה לגמרי של קביעת תורים סינכרון המערכת, וסיום העיצוב
 
-### משימות הסבב מחולקות [כאן](https://github.com/Rut-B/TM-COSMETICS/milestone/4)
+### משימות הסבב מחולקות [כאן](https://github.com/Rut-B/TM-COSMETICS/milestone/5)
 
 ## בעלי תפקידים בסבב ופונקצינליות: 
 
