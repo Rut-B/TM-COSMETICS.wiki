@@ -1,7 +1,6 @@
-# Iter 3 basic Cosmetician's functionality. BCF
+# Iter 4- E2E-functionality  
 <div dir="rtl">
-סבב זה מטרתו לממש פונקציונליות עיקריות עבור צד הקוסמטיקאית.
-
+סבב זה מטרתו לממש פונקציונליות שלמה לגמרי של קביעת תורים סינכרון המערכת, וסיום עיצוב
 ### משימות הסבב מחולקות [כאן](https://github.com/Rut-B/TM-COSMETICS/milestone/4)
 
 ## בעלי תפקידים בסבב ופונקצינליות: 
