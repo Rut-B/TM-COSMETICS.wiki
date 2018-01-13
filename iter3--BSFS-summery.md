@@ -1,7 +1,7 @@
 # summery ITER3-BSFS
 <div dir="rtl">
 
-## [ תיכנון סבב הבא:](https://github.com/Rut-B/TM-COSMETICS/wiki/Iter-3--basic-Cosmetician's-functionality.)
+## [ תיכנון סבב הבא:](https://github.com/Rut-B/TM-COSMETICS/wiki/Iter-4--E2E-functionality)
 
 כולל תכנון משימות בדיקות ועמוד סבב.
 ## [מימוש הסבב](https://github.com/Rut-B/TM-COSMETICS/projects/1)
