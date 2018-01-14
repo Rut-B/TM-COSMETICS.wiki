@@ -98,7 +98,7 @@ guard עובד מעולה
 
 * תיכנון וכתיבה מוכוני בדיקות
 
-[משימות](https://github.com/Rut-B/TM-COSMETICS/milestone/5)
+[משימות](https://github.com/Rut-B/TM-COSMETICS/milestone/4)
 
 
 הפצה [כאן]()
