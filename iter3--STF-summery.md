@@ -1,4 +1,4 @@
-# summery ITER3-BSFS
+# summery ITER3-STF- setting turns functionallity
 <div dir="rtl">
 
 ## [ תיכנון סבב הבא:](https://github.com/Rut-B/TM-COSMETICS/wiki/Iter-4--E2E-functionality)
