@@ -101,4 +101,4 @@ guard עובד מעולה
 [משימות](https://github.com/Rut-B/TM-COSMETICS/milestone/4)
 
 
-הפצה [כאן](https://tmcosm-48ed4.firebaseapp.com/login)
+הפצה [כאן](https://tmcosm-48ed4.firebaseapp.com)
