@@ -1,7 +1,7 @@
 # summery ITER2-BFCS
 <div dir="rtl">
 
-## [ תיכנון סבב הבא:](https://github.com/Rut-B/TM-COSMETICS/wiki/Iter-3-setting-turn's-functionality..)
+## [ תיכנון סבב הבא:](https://github.com/Rut-B/TM-COSMETICS/wiki/Iter-3-setting-turn's-functionality.)
 
 כולל תכנון משימות בדיקות ועמוד סבב.
 ## [מימוש הסבב](https://github.com/Rut-B/TM-COSMETICS/projects/1)
