@@ -32,21 +32,9 @@ https://github.com/Rut-B/TM-COSMETICS/tree/master/src/app/login
 
 ![](https://github.com/Rut-B/TM-COSMETICS/blob/master/images/customer_side.png)
 
-##  SETTINGS PAGE.
 
-דף זה מכיל הגדרות של הלקוח במערכת.
 
-![](https://github.com/Rut-B/TM-COSMETICS/blob/master/images/setting_cus.png)
-
-בדף זה המשתמש יכול לשנות את פרטיו כגון: טלפון. כתובת.שם פרטי ומשפחה .מלבד מייל שכן זהו מזהה משתמש שאינו ניתן 
-
-לשינוי. מאפשר אבטחת האפלקציה. 
-
-קוד הדף נמצא בקישור הבא:
-
-https://github.com/Rut-B/TM-COSMETICS/tree/master/src/app/setting
-
-##  CHOOSE APPOINTMENTS PAGE.
+##  APPOINTMENTS PAGE.
 
 דף זה מכיל מידע על הטיפולים הניתנים במכון הכולל אורך זמן הטיפול מחיר ותיאור. רק לאחר שהמשתמש בוחר טיפול היא רשאי 
 
@@ -59,18 +47,6 @@ https://github.com/Rut-B/TM-COSMETICS/tree/master/src/app/setting
 קוד הדף נמצא בקישור הבא:
 
 https://github.com/Rut-B/TM-COSMETICS/tree/master/src/app/details
-
-##  STORE PAGE.
-
-דף זה מיועד עבור מכירת מוצרים דרך האפלקציה. דף זה אינו מבצע כרגע פונקציוניליות אלא מכיל רק תמונות להמחשה. ניתן 
-
-לשפר דף זה בהמשך.
-
-![](https://github.com/Rut-B/TM-COSMETICS/blob/master/images/store_c.png)
-
-קוד הדף נמצא בקישור הבא:
-
-https://github.com/Rut-B/TM-COSMETICS/tree/master/src/app/store
 
 
 ## CALENDAR PAGE.
@@ -93,6 +69,20 @@ https://github.com/Rut-B/TM-COSMETICS/tree/master/src/app/store
 
 https://github.com/Rut-B/TM-COSMETICS/tree/master/src/app/calendar
 
+
+##  STORE PAGE.
+
+דף זה מיועד עבור מכירת מוצרים דרך האפלקציה. דף זה אינו מבצע כרגע פונקציוניליות אלא מכיל רק תמונות להמחשה. ניתן 
+
+לשפר דף זה בהמשך.
+
+![](https://github.com/Rut-B/TM-COSMETICS/blob/master/images/store_c.png)
+
+קוד הדף נמצא בקישור הבא:
+
+https://github.com/Rut-B/TM-COSMETICS/tree/master/src/app/store
+
+
 ## PROFILE PAGE.
  
 בדף זה המשתמש יוכל לראות את התורים שנקבעו עבורו.
@@ -102,5 +92,23 @@ https://github.com/Rut-B/TM-COSMETICS/tree/master/src/app/calendar
 קוד הדף נמצא בקישור הבא:
 
 https://github.com/Rut-B/TM-COSMETICS/tree/master/src/app/profile
+
+
+##  SETTINGS PAGE.
+
+דף זה מכיל הגדרות של הלקוח במערכת.
+
+![](https://github.com/Rut-B/TM-COSMETICS/blob/master/images/setting_cus.png)
+
+בדף זה המשתמש יכול לשנות את פרטיו כגון: טלפון. כתובת.שם פרטי ומשפחה .מלבד מייל שכן זהו מזהה משתמש שאינו ניתן 
+
+לשינוי. מאפשר אבטחת האפלקציה. 
+
+קוד הדף נמצא בקישור הבא:
+
+https://github.com/Rut-B/TM-COSMETICS/tree/master/src/app/setting
+
+
+
 
 
