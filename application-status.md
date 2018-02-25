@@ -1,18 +1,21 @@
 # מצב המוצר. 
 <div dir="rtl">
+###   home page of application
 
+![](https://github.com/Rut-B/TM-COSMETICS/blob/master/images/home_page.png)
 
 ### customer side:
 בחלק זה נציג את צד של המשתמש-המטופל שיוזם טיפול אצל צד ב' הקוסמטיקאית:
 
-![](https://github.com/Rut-B/TM-COSMETICS/blob/master/images/issues_last.png)
+#### דף הכניסה:(זהה אצל הקוסמטיקאית.)
 
-#### דף הכניסה:
+דף LOGIN המאמת אם המשתמש קיים כבר במערכת, במידה ולא המשתמש יועבר לדף הצטרפות למערכת. על הלקוח להזין את פרטיו כך 
 
+שאלו ישמרו במערכת לכניסה עתידית.(ע"י הכינבה המערכת מזהה את המשתמש אם הינו לקוח-מטופל היא תציג את המידע הרלונטי 
 
-דף LOGIN המאמת אם המשתמש קיים כבר במערכת, במידה ולא המשתמש יועבר לדף הצטרפות למערכת. על הלקוח להזין את פרטיו כך שאלו ישמרו במערכת לכניסה עתידית.
+עבורו כלומר לקוח לא יוכל לראות מידע שיהיה זמין לקוסמטיקאית)
 
-![](https://github.com/Rut-B/TM-COSMETICS/blob/master/images/issues_last.png)
+![](https://github.com/Rut-B/TM-COSMETICS/blob/master/images/login_page.png)
 
 פונקצינליות כניסה למערכת מכילה GUARD כך שלא ניתן להכנס לדפי האפלקציה ללא הזדהות בדך הכניסה.
 
@@ -20,7 +23,10 @@
 
 https://github.com/Rut-B/TM-COSMETICS/tree/master/src/app/login
 
-לאחר הכניסה יופיעו 5 קישורים לדפי האפלקציה:
+לאחר הכניסה יופיעו 5 קישורים לדפי האפלקציה: זהו דף מסוף מצד הלקוחות-המטופלים.
+
+
+![](https://github.com/Rut-B/TM-COSMETICS/blob/master/images/customer_side.png)
 
 #### דף SETTINGS 
 
