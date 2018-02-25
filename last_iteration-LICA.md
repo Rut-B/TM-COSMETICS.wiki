@@ -19,7 +19,7 @@
 
 ![](https://github.com/Rut-B/TM-COSMETICS/blob/master/images/after_last.png)
 
-###  תמונת מצב ISSUESES:
+###  תמונת מצב ISSUES:
 
 ![](https://github.com/Rut-B/TM-COSMETICS/blob/master/images/issues_last.png)
 
