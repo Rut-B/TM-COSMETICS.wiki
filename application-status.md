@@ -151,7 +151,7 @@ https://github.com/Rut-B/TM-COSMETICS/tree/master/src/app/cosmetician-calendar
 
 קוד הדף נמצא כאן:
 
-https://github.com/Rut-B/TM-COSMETICS/tree/master/src/app/cosmetician-products
+https://github.com/Rut-B/TM-COSMETICS/tree/master/src/app/store
 
 ## DETAILS PAGE
 
@@ -177,3 +177,9 @@ https://github.com/Rut-B/TM-COSMETICS/tree/master/src/app/cosmetician-products
 עבודה וכן להוסיף משתמשים. מוצרים. לעדכן מחירים וכו' 
 
 רוב הפונקצינליות עובדות לחלוטין מעט מהם עדין בשלב בדיקות.
+
+![]()
+
+הקוד נמצא בקידור הבא:
+
+https://github.com/Rut-B/TM-COSMETICS/tree/master/src/app/cosmetician-settings
