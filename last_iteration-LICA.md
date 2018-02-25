@@ -1,7 +1,7 @@
 # summery ITER1-MVP
 <div dir="rtl">
 
-כולל תכנון משימות בדיקות ועמוד סבב.
+
 ## [מימוש הסבב](https://github.com/Rut-B/TM-COSMETICS/projects/1)
 
 ## סיכום סבב\רטרוספקטיבה:
