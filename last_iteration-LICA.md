@@ -110,4 +110,4 @@
 הפצה [כאן](https://tmcosm-48ed4.firebaseapp.com/login)
 
 
-## [ סיכום פרויקט ]()
+## [ סיכום פרויקט ](https://github.com/Rut-B/TM-COSMETICS/wiki/project-summary.)
