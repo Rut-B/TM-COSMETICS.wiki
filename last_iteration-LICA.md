@@ -1,4 +1,4 @@
-# summery ITER1-MVP
+#last iteration-complete application. 
 <div dir="rtl">
 
 
@@ -12,7 +12,18 @@
 ## סיכום סבב\רטרוספקטיבה:
 ### תמונת מצב לוח משימות:
 
-![](https://github.com/Rut-B/TM-COSMETICS/blob/master/images/screen.png)
+![](https://github.com/Rut-B/TM-COSMETICS/blob/master/images/last_iter.png)
+
+
+###  תמונת מצב לוח משימות: בסיום האיטרציה:
+
+![](https://github.com/Rut-B/TM-COSMETICS/blob/master/images/after_last.png)
+
+###  תמונת מצב ISSUESES:
+
+![](https://github.com/Rut-B/TM-COSMETICS/blob/master/images/issues_last.png)
+
+
 ## velocity
 
 תיכנון נכון של תוכן איטרציה.
