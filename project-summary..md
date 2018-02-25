@@ -1,1 +1,19 @@
-g
+
+<div dir="rtl">
+
+# סיכום הפרויקט:
+
+
+## [האפלקציה](https://github.com/Rut-B/TM-COSMETICS/wiki/application-status)
+
+## [קוד האפלקציה](https://github.com/Rut-B/TM-COSMETICS)
+
+## [אופן התקנה ושימוש-אופן העברת המערכת ללקוח]()
+
+## [לקחים עיקריים-מצגת](https://github.com/Rut-B/TM-COSMETICS/blob/master/images/TM%20cosmetics%20(2).pdf)
+
+## [סיכום סבב אחרון](https://github.com/Rut-B/TM-COSMETICS/wiki/last_iteration-LICA)
+
+### תהליך הפיתוח:
+
+### רפלקציה על הפרויקט והקורס:
