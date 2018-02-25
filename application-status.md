@@ -73,7 +73,7 @@ https://github.com/Rut-B/TM-COSMETICS/tree/master/src/app/details
 https://github.com/Rut-B/TM-COSMETICS/tree/master/src/app/store
 
 
-#### CALENDAR PAGE.
+## CALENDAR PAGE.
 
 זהו הדף העיקרי של הפרויקט. באמצעותו ניתן לבחור זמן לטיפול.
 
