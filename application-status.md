@@ -165,3 +165,6 @@ https://github.com/Rut-B/TM-COSMETICS/tree/master/src/app/cosmetician-products
 
 ![](https://github.com/Rut-B/TM-COSMETICS/blob/master/images/details_cos_user.png)
 
+קוד הדף נמצא בקישור הבא:
+
+https://github.com/Rut-B/TM-COSMETICS/tree/master/src/app/cosmetician-products
