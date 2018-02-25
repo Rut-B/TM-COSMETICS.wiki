@@ -119,7 +119,7 @@ https://github.com/Rut-B/TM-COSMETICS/tree/master/src/app/setting
 
 לאחר כניסה והזדהות למערכת (בדומה ללקוחות) המערכת תזהה את המתשמש בתור קוסמטקאי ותתן לו את ההרשאות המתאימות.
 
-דף המסוף של הקוסמיטאית הינו:
+דף המסוף של הקוסמיטאית מכיל 4 קישורים לדפים השונים:
 
 ![](https://github.com/Rut-B/TM-COSMETICS/blob/master/images/cosmet_home.png)
 
@@ -147,7 +147,7 @@ https://github.com/Rut-B/TM-COSMETICS/tree/master/src/app/cosmetician-calendar
 
 
 
-![](https://github.com/Rut-B/TM-COSMETICS/blob/master/images/cosmet_home.png)
+![](https://github.com/Rut-B/TM-COSMETICS/blob/master/images/store_cosm.png)
 
 קוד הדף נמצא כאן:
 
@@ -178,7 +178,7 @@ https://github.com/Rut-B/TM-COSMETICS/tree/master/src/app/cosmetician-products
 
 רוב הפונקצינליות עובדות לחלוטין מעט מהם עדין בשלב בדיקות.
 
-![]()
+![](https://github.com/Rut-B/TM-COSMETICS/blob/master/images/setting_cusmet.png)
 
 הקוד נמצא בקידור הבא:
 
