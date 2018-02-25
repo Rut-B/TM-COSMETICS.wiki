@@ -1,8 +1,6 @@
 # summery ITER1-MVP
 <div dir="rtl">
 
-## [ תיכנון סבב הבא:](https://github.com/Rut-B/TM-COSMETICS/wiki/ITER2-MAIN-FUNC)
-
 כולל תכנון משימות בדיקות ועמוד סבב.
 ## [מימוש הסבב](https://github.com/Rut-B/TM-COSMETICS/projects/1)
 
