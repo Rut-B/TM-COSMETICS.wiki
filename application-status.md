@@ -81,4 +81,14 @@ https://github.com/Rut-B/TM-COSMETICS/tree/master/src/app/store
 
 https://github.com/Rut-B/TM-COSMETICS/tree/master/src/app/calendar
 
+#### PROFILE PAGE:
+ 
+בדף זה המשתמש יוכל לראות את התורים שנקבעו עבורו.
+
+![](https://github.com/Rut-B/TM-COSMETICS/blob/master/images/issues_last.png)
+
+קוד הדף נמצא בקישור הבא:
+
+https://github.com/Rut-B/TM-COSMETICS/tree/master/src/app/profile
+
 
