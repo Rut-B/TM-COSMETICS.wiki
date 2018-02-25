@@ -109,6 +109,59 @@ https://github.com/Rut-B/TM-COSMETICS/tree/master/src/app/profile
 https://github.com/Rut-B/TM-COSMETICS/tree/master/src/app/setting
 
 
+*****************************************************************************************************************
+
+ # cosmetician side
+
+בחלק זה יתואר צד הקוסמטיקאית:
+
+הקוסמטיקאית תפיק מאפלקציה זו זימון תורים אוטומטי דרך לקחותיה וכך תיזמון ימי עבודה עבורה בהתאם לשעות הטיפול:
+
+לאחר כניסה והזדהות למערכת (בדומה ללקוחות) המערכת תזהה את המתשמש בתור קוסמטקאי ותתן לו את ההרשאות המתאימות.
+
+דף המסוף של הקוסמיטאית הינו:
+
+![](https://github.com/Rut-B/TM-COSMETICS/blob/master/images/cosmet_home.png)
+
+## calendar page
+
+בדף זה מוצג שעות העבודה עבור הקוסמטיקאית כלומר לכל יום מוצג הטיפולים לאותו היום וכך הקוסמטיקאית יכולה לגזור את 
+
+שעות העבודה לאותו היום.
+
+בדף זה יש אפשרות תצוגה לפי תאריך, ובחירת יום אחרי..
 
 
+![](https://github.com/Rut-B/TM-COSMETICS/blob/master/images/cosmet_home.png)
+
+קוד הדף נמצא כאן:
+
+https://github.com/Rut-B/TM-COSMETICS/tree/master/src/app/cosmetician-calendar
+
+
+## store page.
+
+דף זה אמור להוות חנות בו הקוסמטיקאית מעלה מוצרים מעדכנת וכו' 
+
+דף זה איננו פעיל. ניתן להרחבה בהמשך . משמש כבסיס לפיתוח עתידי.
+
+
+
+![](https://github.com/Rut-B/TM-COSMETICS/blob/master/images/cosmet_home.png)
+
+קוד הדף נמצא כאן:
+
+https://github.com/Rut-B/TM-COSMETICS/tree/master/src/app/cosmetician-products
+
+## DETAILS PAGE
+
+דף זה מכיל פרטים במערכת כגון משתמשים. וימי עבודה שהוגדרו ע"י הקוסמטקאית.
+
+
+
+![](https://github.com/Rut-B/TM-COSMETICS/blob/master/images/details_cos1.png)
+
+![](https://github.com/Rut-B/TM-COSMETICS/blob/master/images/details_cos_days.png)
+
+![](https://github.com/Rut-B/TM-COSMETICS/blob/master/images/details_cos_user.png)
 
