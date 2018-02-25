@@ -1,6 +1,6 @@
 # מצב המוצר. 
 <div dir="rtl">
-###   home page of application
+### home page of application
 
 ![](https://github.com/Rut-B/TM-COSMETICS/blob/master/images/home_page.png)
 
