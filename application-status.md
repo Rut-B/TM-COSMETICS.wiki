@@ -132,7 +132,7 @@ https://github.com/Rut-B/TM-COSMETICS/tree/master/src/app/setting
 בדף זה יש אפשרות תצוגה לפי תאריך, ובחירת יום אחרי..
 
 
-![](https://github.com/Rut-B/TM-COSMETICS/blob/master/images/cosmet_home.png)
+![](https://github.com/Rut-B/TM-COSMETICS/blob/master/images/calander_cosmet.png)
 
 קוד הדף נמצא כאן:
 
