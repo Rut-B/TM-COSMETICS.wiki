@@ -52,7 +52,7 @@ https://github.com/Rut-B/TM-COSMETICS/tree/master/src/app/setting
 
 לקבוע זמן ביומן.
 
-![](https://github.com/Rut-B/TM-COSMETICS/blob/master/images/issues_last.png)
+![](https://github.com/Rut-B/TM-COSMETICS/blob/master/images/choose_app.png)
 
 ### ללא בחירת טיפול לא ניתן לקבוע טיפול בימון!!!
 
@@ -65,6 +65,8 @@ https://github.com/Rut-B/TM-COSMETICS/tree/master/src/app/details
 דף זה מיועד עבור מכירת מוצרים דרך האפלקציה. דף זה אינו מבצע כרגע פונקציוניליות אלא מכיל רק תמונות להמחשה. ניתן 
 
 לשפר דף זה בהמשך.
+
+![](https://github.com/Rut-B/TM-COSMETICS/blob/master/images/store_c.png)
 
 קוד הדף נמצא בקישור הבא:
 
@@ -82,7 +84,7 @@ https://github.com/Rut-B/TM-COSMETICS/tree/master/src/app/store
 השעה הרצויה . וכך יתוזמן לקוסמטיקאית שעות העבודה עפ"י המשתשמים.
 
 
-![](https://github.com/Rut-B/TM-COSMETICS/blob/master/images/issues_last.png)
+![](https://github.com/Rut-B/TM-COSMETICS/blob/master/images/calander_customer.png)
 
 קוד הימון נכתב באמצעות PACKET  של ANGULAR המכיל מבנה  בסיסי ליומן.
 
@@ -95,7 +97,7 @@ https://github.com/Rut-B/TM-COSMETICS/tree/master/src/app/calendar
  
 בדף זה המשתמש יוכל לראות את התורים שנקבעו עבורו.
 
-![](https://github.com/Rut-B/TM-COSMETICS/blob/master/images/issues_last.png)
+![](https://github.com/Rut-B/TM-COSMETICS/blob/master/images/profile.png)
 
 קוד הדף נמצא בקישור הבא:
 
