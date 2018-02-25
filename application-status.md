@@ -168,3 +168,12 @@ https://github.com/Rut-B/TM-COSMETICS/tree/master/src/app/cosmetician-products
 קוד הדף נמצא בקישור הבא:
 
 https://github.com/Rut-B/TM-COSMETICS/tree/master/src/app/cosmetician-products
+
+
+## SETTING PAGE
+
+בדף זה יש את כל הפונקציונליות עבור הקוסמטיקאית: בדף זה הקוסמטיקאית יכולה להגדיר את זמני הפעילות שלה-כלומר שעות 
+
+עבודה וכן להוסיף משתמשים. מוצרים. לעדכן מחירים וכו' 
+
+רוב הפונקצינליות עובדות לחלוטין מעט מהם עדין בשלב בדיקות.
