@@ -1,10 +1,14 @@
-# מצב המוצר. 
-<div dir="rtl">
-### home page of application
+# status of application page. 
+
+
+### home page of application.
 
 ![](https://github.com/Rut-B/TM-COSMETICS/blob/master/images/home_page.png)
 
+<div dir="rtl">
+
 ### customer side:
+
 בחלק זה נציג את צד של המשתמש-המטופל שיוזם טיפול אצל צד ב' הקוסמטיקאית:
 
 #### דף הכניסה:(זהה אצל הקוסמטיקאית.)
