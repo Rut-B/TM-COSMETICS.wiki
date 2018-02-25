@@ -14,6 +14,9 @@
 
 ## [סיכום סבב אחרון](https://github.com/Rut-B/TM-COSMETICS/wiki/last_iteration-LICA)
 
+#### [אבטחת המידע](https://github.com/Rut-B/TM-COSMETICS/wiki/security-and-debug-page)
+
+#### [בדיקות ושיפורים נצרכים](https://github.com/Rut-B/TM-COSMETICS/wiki/security-and-debug-page)
 ### תהליך הפיתוח:
 
 ### רפלקציה על הפרויקט והקורס:
