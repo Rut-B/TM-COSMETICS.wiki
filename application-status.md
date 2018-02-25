@@ -36,7 +36,7 @@ https://github.com/Rut-B/TM-COSMETICS/tree/master/src/app/login
 
 דף זה מכיל הגדרות של הלקוח במערכת.
 
-![](https://github.com/Rut-B/TM-COSMETICS/blob/master/images/issues_last.png)
+![](https://github.com/Rut-B/TM-COSMETICS/blob/master/images/setting_cus.png)
 
 בדף זה המשתמש יכול לשנות את פרטיו כגון: טלפון. כתובת.שם פרטי ומשפחה .מלבד מייל שכן זהו מזהה משתמש שאינו ניתן 
 
