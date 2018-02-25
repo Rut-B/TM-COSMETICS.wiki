@@ -1,17 +1,17 @@
 # status of application page. 
 
 
-### home page of application.
+## home page of application.
 
 ![](https://github.com/Rut-B/TM-COSMETICS/blob/master/images/home_page.png)
 
 <div dir="rtl">
 
-### customer side:
+# customer side:
 
 בחלק זה נציג את צד של המשתמש-המטופל שיוזם טיפול אצל צד ב' הקוסמטיקאית:
 
-#### דף הכניסה:(זהה אצל הקוסמטיקאית.)
+## LOGIN PAGE: (זהה אצל הקוסמטיקאית.)
 
 דף LOGIN המאמת אם המשתמש קיים כבר במערכת, במידה ולא המשתמש יועבר לדף הצטרפות למערכת. על הלקוח להזין את פרטיו כך 
 
@@ -32,7 +32,7 @@ https://github.com/Rut-B/TM-COSMETICS/tree/master/src/app/login
 
 ![](https://github.com/Rut-B/TM-COSMETICS/blob/master/images/customer_side.png)
 
-#### דף SETTINGS 
+##  SETTINGS PAGE.
 
 דף זה מכיל הגדרות של הלקוח במערכת.
 
@@ -46,7 +46,7 @@ https://github.com/Rut-B/TM-COSMETICS/tree/master/src/app/login
 
 https://github.com/Rut-B/TM-COSMETICS/tree/master/src/app/setting
 
-#### דף CHOOSE APPOINTMENTS
+##  CHOOSE APPOINTMENTS PAGE.
 
 דף זה מכיל מידע על הטיפולים הניתנים במכון הכולל אורך זמן הטיפול מחיר ותיאור. רק לאחר שהמשתמש בוחר טיפול היא רשאי 
 
@@ -60,7 +60,7 @@ https://github.com/Rut-B/TM-COSMETICS/tree/master/src/app/setting
 
 https://github.com/Rut-B/TM-COSMETICS/tree/master/src/app/details
 
-#### דף STORE.
+##  STORE PAGE.
 
 דף זה מיועד עבור מכירת מוצרים דרך האפלקציה. דף זה אינו מבצע כרגע פונקציוניליות אלא מכיל רק תמונות להמחשה. ניתן 
 
@@ -93,7 +93,7 @@ https://github.com/Rut-B/TM-COSMETICS/tree/master/src/app/store
 
 https://github.com/Rut-B/TM-COSMETICS/tree/master/src/app/calendar
 
-#### PROFILE PAGE:
+## PROFILE PAGE.
  
 בדף זה המשתמש יוכל לראות את התורים שנקבעו עבורו.
 
