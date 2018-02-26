@@ -17,6 +17,6 @@
 ## [אבטחת המידע](https://github.com/Rut-B/TM-COSMETICS/wiki/security-and-debug-page)
 
 ## [בדיקות ושיפורים נצרכים](https://github.com/Rut-B/TM-COSMETICS/wiki/security-and-debug-page)
-### תהליך הפיתוח:
+### [תהליך הפיתוח](https://github.com/Rut-B/TM-COSMETICS/wiki/project-summary-development)
 
-### רפלקציה על הפרויקט והקורס:
+### [רפלקציה על הפרויקט והקורס](https://github.com/Rut-B/TM-COSMETICS/wiki/project-summary-development)
